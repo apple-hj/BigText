@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; }
+  select { margin-bottom: 20px; padding: 5px; }
+</style>
+</head>
+<body>
+<select id="languageSelector" onchange="changeLanguage()">
+  <option value="en">English</option>
+  <option value="de">Deutsch</option>
+  <option value="fr">Français</option>
+  <option value="ja">日本語</option>
+  <option value="ko">한국어</option>
+  <option value="es">Español</option>
+  <option value="pt">Português</option>
+  <option value="ru">Русский</option>
+  <option value="zh-CN">简体中文</option>
+  <option value="zh-TW">繁體中文</option>
+</select>
+
+<h1 data-i18n="title">Privacy Policy</h1>
+<p data-i18n="lastUpdated">Last updated: December 22, 2026</p>
+
+<p data-i18n="intro">This privacy policy applies to the BigText app (hereinafter referred to as "the App") developed by an individual developer. I am committed to protecting your privacy.</p>
+
+<h2 data-i18n="collectionTitle">Information Collection and Use</h2>
+<p data-i18n="collectionText">The App does not collect any personal information. The App may access device features such as photos and microphone solely for the functionality of displaying text and voice input. No data is transmitted to external servers.</p>
+
+<h2 data-i18n="thirdPartyTitle">Third-Party Services</h2>
+<p data-i18n="thirdPartyText">The App may use third-party services that have their own privacy policies. Please refer to their policies.</p>
+
+<h2 data-i18n="securityTitle">Data Security</h2>
+<p data-i18n="securityText">Since no personal data is collected, there is no risk of data breach.</p>
+
+<h2 data-i18n="changesTitle">Changes to This Privacy Policy</h2>
+<p data-i18n="changesText">I may update this privacy policy from time to time.</p>
+
+<h2 data-i18n="contactTitle">Contact</h2>
+<p data-i18n="contactText">If you have any questions, please contact me at: deveoloper_2020@foxmail.com</p>
+
+<script>
+const translations = {
+  en: {
+    title: "Privacy Policy",
+    lastUpdated: "Last updated: December 22, 2026",
+    intro: "This privacy policy applies to the BigText app (hereinafter referred to as \"the App\") developed by an individual developer. I am committed to protecting your privacy.",
+    collectionTitle: "Information Collection and Use",
+    collectionText: "The App does not collect any personal information. The App may access device features such as photos and microphone solely for the functionality of displaying text and voice input. No data is transmitted to external servers.",
+    thirdPartyTitle: "Third-Party Services",
+    thirdPartyText: "The App may use third-party services that have their own privacy policies. Please refer to their policies.",
+    securityTitle: "Data Security",
+    securityText: "Since no personal data is collected, there is no risk of data breach.",
+    changesTitle: "Changes to This Privacy Policy",
+    changesText: "I may update this privacy policy from time to time.",
+    contactTitle: "Contact",
+    contactText: "If you have any questions, please contact me at: deveoloper_2020@foxmail.com"
+  },
+  de: {
+    title: "Datenschutzerklärung",
+    lastUpdated: "Zuletzt aktualisiert: 22. Dezember 2026",
+    intro: "Diese Datenschutzerklärung gilt für die BigText-App (im Folgenden \"die App\" genannt), die von einem Einzelentwickler entwickelt wurde. Ich bin bestrebt, Ihre Privatsphäre zu schützen.",
+    collectionTitle: "Datenerhebung und -verwendung",
+    collectionText: "Die App erhebt keine persönlichen Informationen. Die App kann auf Gerätefunktionen wie Fotos und Mikrofon ausschließlich für die Funktionen zur Textanzeige und Spracheingabe zugreifen. Es werden keine Daten an externe Server übertragen.",
+    thirdPartyTitle: "Drittanbieterdienste",
+    thirdPartyText: "Die App kann Drittanbieterdienste nutzen, die ihre eigenen Datenschutzrichtlinien haben. Bitte beachten Sie diese.",
+    securityTitle: "Datensicherheit",
+    securityText: "Da keine persönlichen Daten erhoben werden, besteht kein Risiko eines Datenlecks.",
+    changesTitle: "Änderungen dieser Datenschutzerklärung",
+    changesText: "Ich kann diese Datenschutzerklärung von Zeit zu Zeit aktualisieren.",
+    contactTitle: "Kontakt",
+    contactText: "Wenn Sie Fragen haben, kontaktieren Sie mich bitte unter: deveoloper_2020@foxmail.com"
+  },
+  fr: {
+    title: "Politique de Confidentialité",
+    lastUpdated: "Dernière mise à jour : 22 décembre 2026",
+    intro: "Cette politique de confidentialité s'applique à l'application BigText (ci-après dénommée \"l'Application\") développée par un développeur individuel. Je m'engage à protéger votre vie privée.",
+    collectionTitle: "Collecte et Utilisation des Informations",
+    collectionText: "L'Application ne collecte aucune information personnelle. L'Application peut accéder aux fonctionnalités de l'appareil telles que les photos et le microphone uniquement pour les fonctionnalités d'affichage de texte et de saisie vocale. Aucune donnée n'est transmise à des serveurs externes.",
+    thirdPartyTitle: "Services Tiers",
+    thirdPartyText: "L'Application peut utiliser des services tiers qui ont leurs propres politiques de confidentialité. Veuillez vous y référer.",
+    securityTitle: "Sécurité des Données",
+    securityText: "Puisqu'aucune donnée personnelle n'est collectée, il n'y a aucun risque de violation de données.",
+    changesTitle: "Modifications de cette Politique de Confidentialité",
+    changesText: "Je peux mettre à jour cette politique de confidentialité de temps à autre.",
+    contactTitle: "Contact",
+    contactText: "Si vous avez des questions, veuillez me contacter à : deveoloper_2020@foxmail.com"
+  },
+  ja: {
+    title: "プライバシーポリシー",
+    lastUpdated: "最終更新日：2026年12月22日",
+    intro: "このプライバシーポリシーは、個人開発者によって開発されたBigTextアプリ（以下「本アプリ」）に適用されます。私はあなたのプライバシーを保護することをお約束します。",
+    collectionTitle: "情報収集と利用",
+    collectionText: "本アプリは個人情報を収集しません。本アプリはテキスト表示と音声入力の機能のために、写真やマイクなどのデバイス機能にのみアクセスします。外部サーバーにデータは送信されません。",
+    thirdPartyTitle: "第三者サービス",
+    thirdPartyText: "本アプリは独自のプライバシーポリシーを持つ第三者サービスを使用する場合があります。それぞれのポリシーを参照してください。",
+    securityTitle: "データセキュリティ",
+    securityText: "個人データを収集しないため、データ漏洩のリスクはありません。",
+    changesTitle: "このプライバシーポリシーの変更",
+    changesText: "このプライバシーポリシーは随時更新することがあります。",
+    contactTitle: "お問い合わせ",
+    contactText: "ご質問がある場合は、次のメールアドレスまでご連絡ください：deveoloper_2020@foxmail.com"
+  },
+  ko: {
+    title: "개인정보 처리방침",
+    lastUpdated: "최종 업데이트: 2026년 12월 22일",
+    intro: "이 개인정보 처리방침은 개인 개발자가 개발한 BigText 앱(이하 '앱')에 적용됩니다. 나는 귀하의 개인정보 보호를 위해 최선을 다하고 있습니다.",
+    collectionTitle: "정보 수집 및 이용",
+    collectionText: "앱은 개인정보를 수집하지 않습니다. 앱은 텍스트 표시 및 음성 입력 기능을 위해 사진 및 마이크와 같은 기기 기능에만 액세스합니다. 외부 서버로 전송되는 데이터는 없습니다.",
+    thirdPartyTitle: "제3자 서비스",
+    thirdPartyText: "앱은 자체 개인정보 처리방침을 가진 제3자 서비스를 사용할 수 있습니다. 해당 정책을 참조하시기 바랍니다.",
+    securityTitle: "데이터 보안",
+    securityText: "개인 데이터를 수집하지 않으므로 데이터 유출 위험이 없습니다.",
+    changesTitle: "이 개인정보 처리방침의 변경",
+    changesText: "나는 이 개인정보 처리방침을 수시로 업데이트할 수 있습니다.",
+    contactTitle: "연락처",
+    contactText: "질문이 있으시면 다음 이메일로 연락주세요: deveoloper_2020@foxmail.com"
+  },
+  es: {
+    title: "Política de Privacidad",
+    lastUpdated: "Última actualización: 22 de diciembre de 2026",
+    intro: "Esta política de privacidad se aplica a la aplicación BigText (en adelante, \"la App\") desarrollada por un desarrollador individual. Estoy comprometido a proteger su privacidad.",
+    collectionTitle: "Recopilación y Uso de Información",
+    collectionText: "La App no recopila información personal. La App puede acceder a funciones del dispositivo como fotos y micrófono únicamente para la funcionalidad de visualización de texto y entrada de voz. No se transmiten datos a servidores externos.",
+    thirdPartyTitle: "Servicios de Terceros",
+    thirdPartyText: "La App puede utilizar servicios de terceros que tienen sus propias políticas de privacidad. Consulte sus políticas.",
+    securityTitle: "Seguridad de Datos",
+    securityText: "Como no se recopilan datos personales, no hay riesgo de violación de datos.",
+    changesTitle: "Cambios en esta Política de Privacidad",
+    changesText: "Puedo actualizar esta política de privacidad de vez en cuando.",
+    contactTitle: "Contacto",
+    contactText: "Si tiene alguna pregunta, contácteme en: deveoloper_2020@foxmail.com"
+  },
+  pt: {
+    title: "Política de Privacidade",
+    lastUpdated: "Última atualização: 22 de dezembro de 2026",
+    intro: "Esta política de privacidade aplica-se ao aplicativo BigText (doravante referido como \"o Aplicativo\") desenvolvido por um desenvolvedor individual. Estou comprometido em proteger sua privacidade.",
+    collectionTitle: "Coleta e Uso de Informações",
+    collectionText: "O Aplicativo não coleta nenhuma informação pessoal. O Aplicativo pode acessar recursos do dispositivo, como fotos e microfone, exclusivamente para a funcionalidade de exibição de texto e entrada de voz. Nenhum dado é transmitido a servidores externos.",
+    thirdPartyTitle: "Serviços de Terceiros",
+    thirdPartyText: "O Aplicativo pode usar serviços de terceiros que possuem suas próprias políticas de privacidade. Consulte as políticas deles.",
+    securityTitle: "Segurança de Dados",
+    securityText: "Como nenhum dado pessoal é coletado, não há risco de violação de dados.",
+    changesTitle: "Alterações nesta Política de Privacidade",
+    changesText: "Posso atualizar esta política de privacidade de tempos em tempos.",
+    contactTitle: "Contato",
+    contactText: "Se tiver alguma dúvida, entre em contato comigo em: deveoloper_2020@foxmail.com"
+  },
+  ru: {
+    title: "Политика конфиденциальности",
+    lastUpdated: "Последнее обновление: 22 декабря 2026 года",
+    intro: "Эта политика конфиденциальности относится к приложению BigText (далее «Приложение»), разработанному индивидуальным разработчиком. Я обязуюсь защищать вашу конфиденциальность.",
+    collectionTitle: "Сбор и использование информации",
+    collectionText: "Приложение не собирает никакую личную информацию. Приложение может получать доступ к функциям устройства, таким как фотографии и микрофон, исключительно для функциональности отображения текста и голосового ввода. Данные не передаются на внешние серверы.",
+    thirdPartyTitle: "Сторонние сервисы",
+    thirdPartyText: "Приложение может использовать сторонние сервисы, имеющие свои собственные политики конфиденциальности. Пожалуйста, ознакомьтесь с ними.",
+    securityTitle: "Безопасность данных",
+    securityText: "Поскольку личные данные не собираются, риск утечки данных отсутствует.",
+    changesTitle: "Изменения в этой Политике конфиденциальности",
+    changesText: "Я могу время от времени обновлять эту политику конфиденциальности.",
+    contactTitle: "Контакты",
+    contactText: "Если у вас есть вопросы, пожалуйста, свяжитесь со мной по адресу: deveoloper_2020@foxmail.com"
+  },
+  "zh-CN": {
+    title: "隐私政策",
+    lastUpdated: "最后更新：2026年12月22日",
+    intro: "本隐私政策适用于由个人开发者开发的BigText应用（以下简称“本应用”）。我致力于保护您的隐私。",
+    collectionTitle: "信息收集和使用",
+    collectionText: "本应用不收集任何个人信息。本应用可能会访问设备功能（如照片和麦克风），仅用于显示文本和语音输入的功能。不会将任何数据传输到外部服务器。",
+    thirdPartyTitle: "第三方服务",
+    thirdPartyText: "本应用可能使用具有自己隐私政策的第三方服务。请参阅他们的政策。",
+    securityTitle: "数据安全",
+    securityText: "由于不收集个人数据，因此不存在数据泄露的风险。",
+    changesTitle: "本隐私政策的变更",
+    changesText: "我可能会不时更新本隐私政策。",
+    contactTitle: "联系",
+    contactText: "如果您有任何问题，请通过以下邮箱联系我：deveoloper_2020@foxmail.com"
+  },
+  "zh-TW": {
+    title: "隱私權政策",
+    lastUpdated: "最後更新：2026年12月22日",
+    intro: "本隱私權政策適用於由個人開發者開發的BigText應用程式（以下簡稱「本應用程式」）。我致力於保護您的隱私。",
+    collectionTitle: "資訊收集與使用",
+    collectionText: "本應用程式不收集任何個人資訊。本應用程式可能會存取裝置功能（如照片和麥克風），僅用於顯示文字和語音輸入的功能。不會將任何資料傳輸到外部伺服器。",
+    thirdPartyTitle: "第三方服務",
+    thirdPartyText: "本應用程式可能使用具有自己隱私權政策的第三方服務。請參閱他們的政策。",
+    securityTitle: "資料安全",
+    securityText: "由於不收集個人資料，因此不存在資料外洩的風險。",
+    changesTitle: "本隱私權政策的變更",
+    changesText: "我可能會不時更新本隱私權政策。",
+    contactTitle: "聯絡方式",
+    contactText: "如果您有任何問題，請透過以下電子郵件聯絡我：deveoloper_2020@foxmail.com"
+  }
+};
+
+function changeLanguage() {
+  const lang = document.getElementById('languageSelector').value;
+  const elements = document.querySelectorAll('[data-i18n]');
+  elements.forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (translations[lang] && translations[lang][key]) {
+      el.textContent = translations[lang][key];
+    }
+  });
+  document.documentElement.lang = lang;
+}
+
+document.getElementById('languageSelector').value = 'en';
+changeLanguage();
+</script>
+</body>
+</html>

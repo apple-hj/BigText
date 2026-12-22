@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support - BigText</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; }
+  select { margin-bottom: 20px; padding: 5px; }
+  a { color: #0070f3; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<select id="languageSelector" onchange="changeLanguage()">
+  <option value="en">English</option>
+  <option value="de">Deutsch</option>
+  <option value="fr">Français</option>
+  <option value="ja">日本語</option>
+  <option value="ko">한국어</option>
+  <option value="es">Español</option>
+  <option value="pt">Português</option>
+  <option value="ru">Русский</option>
+  <option value="zh-CN">简体中文</option>
+  <option value="zh-TW">繁體中文</option>
+</select>
+
+<h1 data-i18n="title">Support for BigText</h1>
+<p data-i18n="intro">Welcome to the support page for BigText. Here you can find help and contact information.</p>
+
+<h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+<p data-i18n="faqQ1">Q: How do I use the app?</p>
+<p data-i18n="faqA1">A: Simply type or paste text and it will display in full screen.</p>
+<p data-i18n="faqQ2">Q: Is my data safe?</p>
+<p data-i18n="faqA2">A: Yes, the app does not collect any personal data.</p>
+
+<h2 data-i18n="contactTitle">Contact Support</h2>
+<p data-i18n="contactText">If you need further assistance, please email me at: deveoloper_2020@foxmail.com</p>
+
+<p><a href="privacy.html" data-i18n="privacyLink">View Privacy Policy</a></p>
+
+<script>
+const translations = {
+  en: {
+    title: "Support for BigText",
+    intro: "Welcome to the support page for BigText. Here you can find help and contact information.",
+    faqTitle: "Frequently Asked Questions",
+    faqQ1: "Q: How do I use the app?",
+    faqA1: "A: Simply type or paste text and it will display in full screen.",
+    faqQ2: "Q: Is my data safe?",
+    faqA2: "A: Yes, the app does not collect any personal data.",
+    contactTitle: "Contact Support",
+    contactText: "If you need further assistance, please email me at: deveoloper_2020@foxmail.com",
+    privacyLink: "View Privacy Policy"
+  },
+  de: {
+    title: "Support für BigText",
+    intro: "Willkommen auf der Support-Seite für BigText. Hier finden Sie Hilfe und Kontaktinformationen.",
+    faqTitle: "Häufig gestellte Fragen",
+    faqQ1: "F: Wie benutze ich die App?",
+    faqA1: "A: Geben Sie einfach Text ein oder fügen Sie ihn ein, und er wird im Vollbildmodus angezeigt.",
+    faqQ2: "F: Sind meine Daten sicher?",
+    faqA2: "A: Ja, die App sammelt keine persönlichen Daten.",
+    contactTitle: "Support kontaktieren",
+    contactText: "Wenn Sie weitere Unterstützung benötigen, senden Sie mir bitte eine E-Mail an: deveoloper_2020@foxmail.com",
+    privacyLink: "Datenschutzerklärung anzeigen"
+  },
+  fr: {
+    title: "Support pour BigText",
+    intro: "Bienvenue sur la page de support de BigText. Vous trouverez ici de l'aide et des coordonnées.",
+    faqTitle: "Foire aux questions",
+    faqQ1: "Q : Comment utiliser l'application ?",
+    faqA1: "R : Tapez ou collez simplement du texte et il s'affichera en plein écran.",
+    faqQ2: "Q : Mes données sont-elles en sécurité ?",
+    faqA2: "R : Oui, l'application ne collecte aucune donnée personnelle.",
+    contactTitle: "Contacter le support",
+    contactText: "Si vous avez besoin d'une aide supplémentaire, veuillez m'envoyer un e-mail à : deveoloper_2020@foxmail.com",
+    privacyLink: "Voir la politique de confidentialité"
+  },
+  ja: {
+    title: "BigTextのサポート",
+    intro: "BigTextのサポートページへようこそ。ここではヘルプと連絡先情報を見つけることができます。",
+    faqTitle: "よくある質問",
+    faqQ1: "Q: アプリの使い方は？",
+    faqA1: "A: テキストを入力または貼り付けるだけで、フルスクリーンに表示されます。",
+    faqQ2: "Q: データは安全ですか？",
+    faqA2: "A: はい、アプリは個人データを収集しません。",
+    contactTitle: "サポートへの連絡",
+    contactText: "さらにサポートが必要な場合は、次のメールアドレスまでご連絡ください：deveoloper_2020@foxmail.com",
+    privacyLink: "プライバシーポリシーを表示"
+  },
+  ko: {
+    title: "BigText 지원",
+    intro: "BigText 지원 페이지에 오신 것을 환영합니다. 여기에서 도움말과 연락처 정보를 찾을 수 있습니다.",
+    faqTitle: "자주 묻는 질문",
+    faqQ1: "Q: 앱을 어떻게 사용하나요?",
+    faqA1: "A: 텍스트를 입력하거나 붙여넣기만 하면 전체 화면에 표시됩니다.",
+    faqQ2: "Q: 내 데이터는 안전한가요?",
+    faqA2: "A: 네, 앱은 개인 데이터를 수집하지 않습니다.",
+    contactTitle: "지원 문의",
+    contactText: "추가 지원이 필요하면 다음 이메일로 문의하세요: deveoloper_2020@foxmail.com",
+    privacyLink: "개인정보 처리방침 보기"
+  },
+  es: {
+    title: "Soporte para BigText",
+    intro: "Bienvenido a la página de soporte de BigText. Aquí encontrarás ayuda e información de contacto.",
+    faqTitle: "Preguntas Frecuentes",
+    faqQ1: "P: ¿Cómo uso la aplicación?",
+    faqA1: "R: Simplemente escribe o pega texto y se mostrará en pantalla completa.",
+    faqQ2: "P: ¿Son seguros mis datos?",
+    faqA2: "R: Sí, la aplicación no recopila datos personales.",
+    contactTitle: "Contactar Soporte",
+    contactText: "Si necesitas más ayuda, por favor envíame un correo a: deveoloper_2020@foxmail.com",
+    privacyLink: "Ver Política de Privacidad"
+  },
+  pt: {
+    title: "Suporte para BigText",
+    intro: "Bem-vindo à página de suporte do BigText. Aqui você encontra ajuda e informações de contato.",
+    faqTitle: "Perguntas Frequentes",
+    faqQ1: "P: Como uso o aplicativo?",
+    faqA1: "R: Basta digitar ou colar o texto e ele será exibido em tela cheia.",
+    faqQ2: "P: Meus dados estão seguros?",
+    faqA2: "R: Sim, o aplicativo não coleta dados pessoais.",
+    contactTitle: "Contatar Suporte",
+    contactText: "Se precisar de mais ajuda, envie-me um e-mail para: deveoloper_2020@foxmail.com",
+    privacyLink: "Ver Política de Privacidade"
+  },
+  ru: {
+    title: "Поддержка BigText",
+    intro: "Добро пожаловать на страницу поддержки BigText. Здесь вы найдете справку и контактную информацию.",
+    faqTitle: "Часто задаваемые вопросы",
+    faqQ1: "В: Как пользоваться приложением?",
+    faqA1: "О: Просто введите или вставьте текст, и он отобразится на весь экран.",
+    faqQ2: "В: Безопасны ли мои данные?",
+    faqA2: "О: Да, приложение не собирает личные данные.",
+    contactTitle: "Связаться с поддержкой",
+    contactText: "Если вам нужна дополнительная помощь, пожалуйста, напишите мне на: deveoloper_2020@foxmail.com",
+    privacyLink: "Посмотреть политику конфиденциальности"
+  },
+  "zh-CN": {
+    title: "BigText 支持",
+    intro: "欢迎来到 BigText 的支持页面。您可以在这里找到帮助和联系信息。",
+    faqTitle: "常见问题",
+    faqQ1: "问：如何使用该应用？",
+    faqA1: "答：只需输入或粘贴文本，它就会全屏显示。",
+    faqQ2: "问：我的数据安全吗？",
+    faqA2: "答：是的，该应用不收集任何个人数据。",
+    contactTitle: "联系支持",
+    contactText: "如果您需要进一步的帮助，请通过以下邮箱联系我：deveoloper_2020@foxmail.com",
+    privacyLink: "查看隐私政策"
+  },
+  "zh-TW": {
+    title: "BigText 支援",
+    intro: "歡迎來到 BigText 的支援頁面。您可以在這裡找到協助和聯絡資訊。",
+    faqTitle: "常見問題",
+    faqQ1: "問：如何使用該應用程式？",
+    faqA1: "答：只需輸入或貼上文字，它就會全螢幕顯示。",
+    faqQ2: "問：我的資料安全嗎？",
+    faqA2: "答：是的，該應用程式不收集任何個人資料。",
+    contactTitle: "聯絡支援",
+    contactText: "如果您需要進一步的協助，請透過以下電子郵件聯絡我：deveoloper_2020@foxmail.com",
+    privacyLink: "查看隱私權政策"
+  }
+};
+
+function changeLanguage() {
+  const lang = document.getElementById('languageSelector').value;
+  const elements = document.querySelectorAll('[data-i18n]');
+  elements.forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (translations[lang] && translations[lang][key]) {
+      el.textContent = translations[lang][key];
+    }
+  });
+  document.documentElement.lang = lang;
+}
+
+document.getElementById('languageSelector').value = 'en';
+changeLanguage();
+</script>
+</body>
+</html>
